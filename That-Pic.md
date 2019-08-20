@@ -1,1 +1,1 @@
-![A Rocket Ship Launching](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj097qa75HkAhUBOn0KHaBvAdUQjRx6BAgBEAQ&url=http%3A%2F%2Fwww.qrg.northwestern.edu%2Fprojects%2Fvss%2Fdocs%2FNavigation%2F1-how-put-into-orbit.html&psig=AOvVaw3gj8rctsJKlR5nJILuVmx4&ust=1566404922033723)
+![A Rocket Ship Launching](http://www.qrg.northwestern.edu/projects/vss/docs/media/Navigation/shuttle6.gif)
